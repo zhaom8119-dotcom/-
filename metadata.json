@@ -1,0 +1,7 @@
+{
+  "name": "文言 - Classical Echo",
+  "description": "Transforms spoken modern Chinese into elegant Classical Chinese using AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
